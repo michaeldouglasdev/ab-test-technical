@@ -1,10 +1,10 @@
 # code-with-quarkus
 
-## Como rodar o projeto
+## How to run the project
 
-- **Subir o banco (Docker):** `docker-compose up -d` — sobe o MySQL em `localhost:3306`
-- **Rodar em modo desenvolvimento:** `./mvnw quarkus:dev` — a aplicação sobe em <http://localhost:8080>.
-- **Rodar os testes:** `./mvnw test`.
+- **Start the database (Docker):** `docker-compose up -d` — runs MySQL on `localhost:3306`
+- **Run in development mode:** `./mvnw quarkus:dev` — the application runs at <http://localhost:8080>
+- **Run tests:** `./mvnw test`
 
 ---
 
